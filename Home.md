@@ -2,7 +2,7 @@
 
 (Maybe this needs to be a patch file for a few modules. These are the affected parts...)
 
-**mpegts-mythtv.c** Module from libavformat.so (linux) enables correct enumeration of all channels (audio, video, data) within a stream/file for processing by MythTV utilities; in particular for Mytharchive. MythTV ffmpeg only enumerates first 8 streams - this number is frequently exceeded by some sources (eg BBC HD-TV programme material and similar).
+**mpegts-mythtv.c** Module from libavformat.so (linux) enables correct enumeration of all channels (audio, video, data) within a stream/file for processing by MythTV utilities; in particular for MythArchive. MythTV ffmpeg only enumerates first 8 streams - this number is frequently exceeded by some sources (eg BBC HD-TV programme material and similar).
 
 **mythburn.py** Script within MythArchive that assumes correct enumeration of channels within a stream, configures and manages utilities to transcode to an alternative output medium (eg writeable DVD) for archive purposes. Needs numerous corrections to remain consistent and take advantage of a fully functional _libavformat_. Also corrects multiple typos and errors.
 
